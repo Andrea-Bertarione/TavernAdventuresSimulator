@@ -4,5 +4,5 @@ import java.util.Map;
 
 public interface IClass {
     String getName();
-    Map<Class<IStat>, Double> getStatMulti();
+    Map<Class<? extends IStat>, Double> getStatMulti();
 }

@@ -7,5 +7,12 @@ public interface IAdventurer {
     AdventureRank getRank();
     IClass getAdventurerClass();
     int getLevel();
+    int getGold();
+    String getAdventurerName();
+    boolean isAdventurerAlive();
 
+    void gainLevel();
+    void addGold(int sum);
+    void die();
+    void revive();
 }
